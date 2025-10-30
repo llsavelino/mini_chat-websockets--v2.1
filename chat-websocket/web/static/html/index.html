@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat WebSocket Profissional</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="chat-container">
+        <header class="chat-header">
+            <div class="header-content">
+                <div class="header-left">
+                    <i class="fas fa-comments"></i>
+                    <h1>Chat WebSocket</h1>
+                </div>
+                <div class="header-right">
+                    <div class="connection-status" id="connectionStatus">
+                        <div class="status-indicator disconnected"></div>
+                        <span>Desconectado</span>
+                    </div>
+                    <div class="users-count" id="usersCount">
+                        <i class="fas fa-users"></i>
+                        <span>0 usuários</span>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <main class="chat-main">
+            <div class="messages-container" id="messagesContainer">
+                <div class="welcome-message">
+                    <i class="fas fa-rocket"></i>
+                    <h2>Bem-vindo ao Chat!</h2>
+                    <p>Digite seu nome e comece a conversar</p>
+                </div>
+            </div>
+        </main>
+
+        <footer class="chat-footer">
+            <div class="user-input-section" id="userInputSection">
+                <div class="input-group">
+                    <input type="text" id="usernameInput" placeholder="Digite seu nome..." maxlength="20">
+                    <button id="joinBtn" class="join-btn">
+                        <i class="fas fa-sign-in-alt"></i>
+                        Entrar
+                    </button>
+                </div>
+            </div>
+
+            <div class="message-input-section" id="messageInputSection" style="display: none;">
+                <div class="input-group">
+                    <input type="text" id="messageInput" placeholder="Digite sua mensagem..." maxlength="500">
+                    <button id="sendBtn" class="send-btn">
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </div>
+                <div class="chat-actions">
+                    <button id="disconnectBtn" class="disconnect-btn">
+                        <i class="fas fa-sign-out-alt"></i>
+                        Sair
+                    </button>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Notification container -->
+    <div class="notification-container" id="notificationContainer"></div>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>

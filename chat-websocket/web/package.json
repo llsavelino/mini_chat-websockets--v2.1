@@ -1,0 +1,25 @@
+{
+  "name": "chat-websocket-typescript",
+  "version": "1.0.0",
+  "description": "Chat WebSocket profissional com TypeScript",
+  "main": "main.go",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "dev": "tsc --watch & go run main.go",
+    "start": "go run main.go"
+  },
+  "keywords": [
+    "websocket",
+    "chat",
+    "typescript",
+    "go",
+    "gorilla"
+  ],
+  "author": "Manus AI",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "@types/node": "^20.0.0"
+  }
+}
